@@ -1,0 +1,11 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Arial', 'Comic Sans MS', sans-serif;
+  overflow-x: hidden;
+  background: #0a0e27;
+}
